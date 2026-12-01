@@ -8,7 +8,10 @@ export default defineEventHandler(async (event) => {
   const [profile, experience, projects, cv, fonts] = await Promise.all([
     queryCollection(event, 'profile').first(),
     queryCollection(event, 'experience').order('start', 'DESC').all(),
-    queryCollection(event, 'projects').order('stem', 'ASC').all(),
+    queryCollection(event, 'projects')
+      .order('year', 'DESC')
+      .order('stem', 'ASC')
+      .all(),
     queryCollection(event, 'cv').first(),
     loadCvFonts(),
   ])

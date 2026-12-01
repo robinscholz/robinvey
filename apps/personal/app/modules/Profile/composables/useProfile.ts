@@ -12,7 +12,10 @@ export async function useProfile() {
           .order('year', 'DESC')
           .order('stem', 'ASC')
           .all(),
-        queryCollection('projects').order('stem', 'ASC').all(),
+        queryCollection('projects')
+          .order('year', 'DESC')
+          .order('stem', 'ASC')
+          .all(),
         queryCollection('writing').order('date', 'DESC').all(),
       ])
 

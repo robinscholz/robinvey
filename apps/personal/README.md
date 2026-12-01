@@ -32,7 +32,7 @@ summary: 'I build interfaces and the systems underneath them: design systems …
 | `profile.yml`      | `profile`    | Name, role, location, email and links; the CV reads its email and links          |
 | `experience/*.yml` | `experience` | Work, newest first by `start`                                                    |
 | `sites/*.yml`      | `sites`      | Sites, newest first by `year`, then in file order, each with a short description |
-| `projects/*.yml`   | `projects`   | Projects, in file order (`1.mirror.yml` comes first)                             |
+| `projects/*.yml`   | `projects`   | Projects, newest first by `year`, then in file order                             |
 | `writing/*.yml`    | `writing`    | Articles published elsewhere, newest first by `date`                             |
 | `cv.yml`           | `cv`         | Everything only the PDF shows: summary, education, etc.                          |
 
